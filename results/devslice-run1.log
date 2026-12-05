@@ -1,0 +1,26 @@
+{
+ "lru-rerun": {
+  "returncode": 0,
+  "seconds": 73.494,
+  "summary": {
+   "file": "out/rejectx-ap-1_0.508154_lru_366.475GB/full_0_0.1_cache_perf.txt.lzma",
+   "PeakServiceTimeSavedRatio1": 0.7762384579038265,
+   "ServiceTimeSavedRatio1": 0.2746800966156382,
+   "FlashWriteRate": 35.624800685317396,
+   "IOPSSavedRatio": 0.34583873374965635,
+   "PeakServiceTimeUsed1": 7.09685314686385
+  }
+ },
+ "fifo": {
+  "returncode": 0,
+  "seconds": 72.696,
+  "summary": {
+   "file": "out/rejectx-ap-1_0.508154_fifo_366.475GB/full_0_0.1_cache_perf.txt.lzma",
+   "PeakServiceTimeSavedRatio1": 0.7745253817829084,
+   "ServiceTimeSavedRatio1": 0.25718746677883075,
+   "FlashWriteRate": 37.31381672273017,
+   "IOPSSavedRatio": 0.32814893366324965,
+   "PeakServiceTimeUsed1": 7.151185314696022
+  }
+ }
+}

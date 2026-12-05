@@ -1,0 +1,126 @@
+{
+  "paper": {
+    "title": "Baleen: ML Admission & Prefetching for Flash Caches",
+    "version": "USENIX FAST 2024 proceedings PDF (pages 347 to 363 of the proceedings plus supplement)",
+    "url": "https://www.usenix.org/system/files/fast24-wong.pdf",
+    "pdf_sha256": "baed5b05c3505a65e30b82b8f9cf940436b66aa0c81a5978f7a16cb498496c68"
+  },
+  "depth": "express",
+  "pages_total": 26,
+  "pages_read": 14,
+  "pages_skimmed": 12,
+  "pages_read_list": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    18
+  ],
+  "pages_skimmed_list": [
+    14,
+    15,
+    16,
+    17,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+  ],
+  "sections_read": [
+    "Cover page (author affiliations)",
+    "Abstract",
+    "1 Introduction",
+    "2 Background (2.1 to 2.4)",
+    "3 Exploring potential gains in flash caching (3.1 to 3.6)",
+    "4 Baleen Implementation (4.1 to 4.3)",
+    "5.1 Experimental setup",
+    "5.2 Baleen reduces Peak DT over baselines",
+    "5.3 to 5.6",
+    "6 Lessons from deploying ML in production",
+    "7 Additional related work",
+    "8 Conclusion",
+    "9 Artifact Appendix"
+  ],
+  "sections_skimmed": [
+    "References (pages 14 to 17)",
+    "Supplementary appendices A to C (pages 19 to 26)"
+  ],
+  "figures_total": 27,
+  "figures_inspected": [
+    "Figure 9 (page 11, rendered as an image and cropped at 300 dpi; per-trace bars read off the image)",
+    "Figure 8 (page 11, rendered as an image at 110 dpi)",
+    "Figure 10 (page 11, rendered as an image at 110 dpi)",
+    "Figure 11 (page 11, rendered as an image at 110 dpi)",
+    "Figure 1, 2, 3, 13, 14, 15 (captions and extracted text only, not inspected as images)",
+    "Table 1 (extracted text only; column assignment unconfirmed)"
+  ],
+  "code": {
+    "repo": "https://github.com/wonglkd/BCacheSim",
+    "commit": "ddeb2d8035483b5943fa57df1932ffc7d1134b6d",
+    "license": "Apache-2.0",
+    "files_read": [
+      {
+        "path": "cachesim/simulate_ap.py",
+        "lines": 183
+      },
+      {
+        "path": "README.md",
+        "lines": 103
+      },
+      {
+        "path": "LICENSE (first 15 lines and last 5 lines: Apache License 2.0 header and appendix)",
+        "lines": 20
+      }
+    ],
+    "other_files_read": [
+      {
+        "repo": "https://github.com/wonglkd/Baleen-FAST24",
+        "commit": "4e3a9205b1f1bd72bffd66dd52bd5b06509089e9",
+        "path": "README.md",
+        "lines": 163
+      }
+    ]
+  },
+  "excluded": [
+    {
+      "path": "cachesim/sim_cache.py",
+      "reason": "simulation loop and Disk-head Time accounting; to be read in the baseline stage before the first run"
+    },
+    {
+      "path": "cachesim/admission_policies.py",
+      "reason": "RejectX and learned admission code path; to be read in the baseline stage"
+    },
+    {
+      "path": "cachesim/prefetchers.py",
+      "reason": "only needed if the reproduced run includes ML prefetching"
+    },
+    {
+      "path": "episodic_analysis/",
+      "reason": "training path; read in the baseline stage if the Baleen run is kept"
+    },
+    {
+      "path": "Baleen-FAST24 notebooks and scripts",
+      "reason": "no license; README read only, kept out of public files"
+    }
+  ],
+  "open_questions": [
+    "Does run time scale with the --limit fraction, and does a prefix of Region1 keep the simulated Peak DT window inside it (Figure 15 puts the testbed peak on Day 5)?",
+    "Which sample rate did Figure 9 use for Region1? Section 5.1 says simulator results used 0.1% to 5% samples, higher for smaller workloads, but does not give the per-trace rate.",
+    "The simulator's default --log-interval is 3600 s while the paper defines Peak DT over 10-minute windows; which interval does the artifact example config set?",
+    "Is there a macOS arm64 wheel for spookyhash, or does pip build it from source?",
+    "Table 1 column assignment from text extraction (Region1: 244, 3.41, 18%, 54%, 316) needs checking against the table image."
+  ]
+}

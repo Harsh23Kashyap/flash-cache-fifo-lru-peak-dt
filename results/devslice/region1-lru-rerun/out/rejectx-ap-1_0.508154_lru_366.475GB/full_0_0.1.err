@@ -1,0 +1,109 @@
+[0] TimeLeft | [1] I   | [2] TraceTime | [3] Hrs$ | [4] %GETs | [5] GETs$ | [6] PUTs$ | [7] STGet%$ | [8] PeakST%$ | [9] STGetNoCa%$ | [10] STPut%$ | [11] ReqMBs$ | [12] GetMBs$ | [13] PutMBs$ | [14] FlaMBs$ | [15] PreMBs$ | [16] STSaved%$ | [17] Accept%$ | [18] STLate%$ | [19] Wasted%$ | [20] EA$ | [21] AvgIAMax | [22] RAMGb | [23] EstTotalTime | [24] Speedup$ | [25] GET/Ts$ | [26] GET/s$ | [27] WarningRootEpNotfound | [28] WarningPutStartsAfterZero | [29] Flashcache/warningAdmittedEpsUnknown
+2026-12-01 22:40:28> [0] 0.77m    | [1] 1   | [2] 0.17h     | [3] 0.2  | [4] 0.2   | [5] 228   | [6] 17    | [7] 20.75   | [8] 0.00     | [9] 29.16       | [10] 5.11    | [11] 881.34  | [12] 684.77  | [13] 216.82  | [14] 98.39   | [15] 0.00    | [16] 28.9%     | [17] 14.38%   | [18] 6.6%     | [19] 0.0%     | [20] 0   | [21] (10,28s) | [22] 0.1   | [23] 0.77m        | [24] 7.30     | [25] 0.4     | [26] 2751.8 | [27] 228 | [28] 17 | [29] 476
+2026-12-01 22:40:28> [0] TimeLeft | [1] I   | [2] TraceTime | [3] Hrs$ | [4] %GETs | [5] GETs$ | [6] PUTs$ | [7] STGet%$ | [8] PeakST%$ | [9] STGetNoCa%$ | [10] STPut%$ | [11] ReqMBs$ | [12] GetMBs$ | [13] PutMBs$ | [14] FlaMBs$ | [15] PreMBs$ | [16] STSaved%$ | [17] Accept%$ | [18] STLate%$ | [19] Wasted%$ | [20] EA$       | [21] AvgIAMax  | [22] RAMGb | [23] EstTotalTime | [24] Speedup$ | [25] GET/Ts$ | [26] GET/s$ | [27] WarningRootEpNotfound | [28] WarningPutStartsAfterZero | [29] Flashcache/warningAdmittedEpsUnknown | [30] Flashcache/warningAdmitsPartial | [31] Flashcache/warningAdmitsPartialEpisodes | [32] Flashcache/warningEvictedEpisodenotfound
+2026-12-01 22:40:38> [0] 1m       | [1] 145 | [2] 1d0.17h   | [3] 24.0 | [4] 14.3  | [5] 18030 | [6] 2960  | [7] 12.55   | [8] 23.10    | [9] 20.66       | [10] 5.09    | [11] 720.15  | [12] 445.05  | [13] 205.75  | [14] 30.57   | [15] 0.00    | [16] 39.2%     | [17] 6.81%    | [18] 2.9%     | [19] 42.0%    | [20] (1831,2h) | [21] (352,24m) | [22] 0.2   | [23] 1.2m         | [24] 8.71     | [25] 0.2     | [26] 1816.9 | [27] 18258 | [28] 2977 | [29] 21607 | [30] 1495 | [31] 571 | [32] 18606
+2026-12-01 22:40:38> [0] 0.78m    | [1] 290 | [2] 2d0.33h   | [3] 24.2 | [4] 27.5  | [5] 16688 | [6] 3414  | [7] 12.18   | [8] 24.27    | [9] 16.26       | [10] 5.79    | [11] 521.68  | [12] 403.13  | [13] 233.57  | [14] 29.09   | [15] 0.00    | [16] 25.1%     | [17] 3.56%    | [18] 3.5%     | [19] 46.8%    | [20] (1830,2h) | [21] (338,22m) | [22] 0.2   | [23] 1.1m         | [24] 10.25    | [25] 0.2     | [26] 1965.9 | [27] 34946 | [28] 6391 | [29] 41854 | [30] 3992 | [31] 1238 | [32] 38853
+2026-12-01 22:40:46> [0] 0.67m    | [1] 434 | [2] 3d0.34h   | [3] 24.0 | [4] 40.4  | [5] 16541 | [6] 3206  | [7] 12.22   | [8] 24.27    | [9] 16.37       | [10] 5.21    | [11] 528.04  | [12] 419.45  | [13] 207.33  | [14] 33.07   | [15] 0.00    | [16] 25.4%     | [17] 2.73%    | [18] 3.9%     | [19] 46.0%    | [20] (1702,2h) | [21] (329,22m) | [22] 0.2   | [23] 1.1m         | [24] 9.79     | [25] 0.2     | [26] 1873.3 | [27] 51487 | [28] 9597 | [29] 64722 | [30] 5662 | [31] 1906 | [32] 61721
+2026-12-01 22:40:55> [0] 0.51m    | [1] 579 | [2] 4d0.5h    | [3] 24.2 | [4] 55.3  | [5] 18905 | [6] 3238  | [7] 14.95   | [8] 29.18    | [9] 20.01       | [10] 4.97    | [11] 672.47  | [12] 526.45  | [13] 194.52  | [14] 45.88   | [15] 0.00    | [16] 25.3%     | [17] 2.70%    | [18] 4.5%     | [19] 37.4%    | [20] (1317,1h) | [21] (318,21m) | [22] 0.2   | [23] 1.1m         | [24] 8.49     | [25] 0.2     | [26] 1844.9 | [27] 70392 | [28] 12835 | [29] 96642 | [30] 7839 | [31] 2767 | [32] 93641
+2026-12-01 22:41:05> [0] 0.35m    | [1] 723 | [2] 5d0.5h    | [3] 24.0 | [4] 69.5  | [5] 18037 | [6] 2961  | [7] 15.14   | [8] 33.41    | [9] 19.43       | [10] 4.80    | [11] 657.17  | [12] 537.16  | [13] 190.83  | [14] 37.78   | [15] 0.00    | [16] 22.1%     | [17] 1.72%    | [18] 3.8%     | [19] 37.7%    | [20] (1465,2h) | [21] (326,21m) | [22] 0.2   | [23] 1.1m         | [24] 8.94     | [25] 0.2     | [26] 1867.2 | [27] 88429 | [28] 15796 | [29] 122753 | [30] 9853 | [31] 3618 | [32] 119752
+2026-12-01 22:41:15> [0] 0.15m    | [1] 868 | [2] 6d0.67h   | [3] 24.2 | [4] 85.7  | [5] 20679 | [6] 2395  | [7] 16.10   | [8] 33.41    | [9] 21.25       | [10] 4.02    | [11] 702.84  | [12] 572.59  | [13] 161.70  | [14] 38.76   | [15] 0.00    | [16] 24.2%     | [17] 1.43%    | [18] 3.5%     | [19] 40.3%    | [20] (1442,2h) | [21] (339,22m) | [22] 0.2   | [23] 1.1m         | [24] 8.49     | [25] 0.2     | [26] 2018.1 | [27] 109108 | [28] 18191 | [29] 149733 | [30] 11526 | [31] 4352 | [32] 146732
+2026-12-01 22:41:25> [0] TimeLeft | [1] I    | [2] TraceTime | [3] Hrs$ | [4] %GETs | [5] GETs$ | [6] PUTs$ | [7] STGet%$ | [8] PeakST%$ | [9] STGetNoCa%$ | [10] STPut%$ | [11] ReqMBs$ | [12] GetMBs$ | [13] PutMBs$ | [14] FlaMBs$ | [15] PreMBs$ | [16] STSaved%$ | [17] Accept%$ | [18] STLate%$ | [19] Wasted%$ | [20] EA$       | [21] AvgIAMax  | [22] RAMGb | [23] EstTotalTime | [24] Speedup$ | [25] GET/Ts$ | [26] GET/s$ | [27] WarningRootEpNotfound | [28] WarningPutStartsAfterZero | [29] Flashcache/warningAdmittedEpsUnknown | [30] Flashcache/warningAdmitsPartial | [31] Flashcache/warningAdmitsPartialEpisodes | [32] Flashcache/warningEvictedEpisodenotfound
+2026-12-01 22:41:35> [0]          | [1] 1008 | [2] 6d24h     | [3] 23.3 | [4] 100.0 | [5] 18197 | [6] 2298  | [7] 14.11   | [8] 33.41    | [9] 20.14       | [10] 4.12    | [11] 679.91  | [12] 519.25  | [13] 167.19  | [14] 33.68   | [15] 0.00    | [16] 29.9%     | [17] 1.02%    | [18] 3.2%     | [19] 36.4%    | [20] (1564,2h) | [21] (348,23m) | [22] 0.2   | [23] 1.1m         | [24] 8.25     | [25] 0.2     | [26] 1790.8 | [27] 127305 | [28] 20489 | [29] 172322 | [30] 12776 | [31] 5002 | [32] 169321
+2026-12-01 22:41:35> Results preview: 
+2026-12-01 22:41:35>  Trace: {'region': '201910', 'sample_ratio': 0.1, 'start': 0.0, 'only_gets': False} 
+2026-12-01 22:41:35>  AP: rejectx, RejectX(threshold=1.0, window=1525.48, factor=0.508154) 
+2026-12-01 22:41:35>  Eviction Policy: LRU, <BCacheSim.cachesim.eviction_policies.QueueCache object at 0x149f3cf50> 
+2026-12-01 22:41:35>  Average TTL: 0.00 s 
+2026-12-01 22:41:35>  Duration so far: 6 days 23 hrs 57 mins 22 secs 
+2026-12-01 22:41:35>  Duration: 6 days 23 hrs 57 mins 22 secs (10 mins intervals) 
+2026-12-01 22:41:35>  Service Time Utilization (%)                         - 18.76250 
+2026-12-01 22:41:35>  Service Time Utilization (%) [GET]                   - 13.90071 
+2026-12-01 22:41:35>  Service Time Utilization (%) [PUT]                   - 4.86179 
+2026-12-01 22:41:35>  Peak Service Time Utilization (%)                    - 44.35496 
+2026-12-01 22:41:35>  Peak Service Time Utilization (%) [PUT]              - 13.78412 
+2026-12-01 22:41:35>  Peak Service Time Utilization (%) [GET]              - 32.85580 
+2026-12-01 22:41:35>  P99 Service Time Utilization (%)                     - 29.60424 
+2026-12-01 22:41:35>  P99.9 Service Time Utilization (%)                   - 39.80833 
+2026-12-01 22:41:35>  P99.99 Service Time Utilization (%)                  - 43.90030 
+2026-12-01 22:41:35>  P99 Service Time Utilization (%) [GET]               - 23.41674 
+2026-12-01 22:41:35>  P99.9 Service Time Utilization (%) [GET]             - 30.71864 
+2026-12-01 22:41:35>  P99.99 Service Time Utilization (%) [GET]            - 32.64209 
+2026-12-01 22:41:35>  P99 Service Time Utilization (%) [GET-NoCache]       - 36.42881 
+2026-12-01 22:41:35>  P99.9 Service Time Utilization (%) [GET-NoCache]     - 67.16339 
+2026-12-01 22:41:35>  P99.99 Service Time Utilization (%) [GET-NoCache]    - 138.86694 
+2026-12-01 22:41:35>  P99 Service Time Utilization (%) [PUT]               - 10.70621 
+2026-12-01 22:41:35>  P99.9 Service Time Utilization (%) [PUT]             - 13.09393 
+2026-12-01 22:41:35>  P99.99 Service Time Utilization (%) [PUT]            - 13.71510 
+2026-12-01 22:41:35>  P99 Service Time Saved ratio 1                       - 0.35719 
+2026-12-01 22:41:35>  P99.9 Service Time Saved ratio 1                     - 0.54263 
+2026-12-01 22:41:35>  P99.99 Service Time Saved ratio 1                    - 0.76494 
+2026-12-01 22:41:35>  Peak Service Time Saved ratio 1 (range)              - 0.77624 
+2026-12-01 22:41:35>  Peak Service Time Saved ratio 2 (1st M to end)       - 0.77516 
+2026-12-01 22:41:35>  Service Time Saved ratio 1 (range)                   - 0.27468 
+2026-12-01 22:41:35>  Service Time Saved ratio 2 (first miss to end)       - 0.27200 
+2026-12-01 22:41:35>  Service Time Saved ratio 3 (start to end)            - 0.26977 
+2026-12-01 22:41:35>  Service Time Saved ratio                             - 0.26977 
+2026-12-01 22:41:35>  Bonus STS beyond STS(A) (Assumed EA too short)       - 0.00000 
+2026-12-01 22:41:35>  Est Service Time Lost from late/readmits             - 0.03611 
+2026-12-01 22:41:35>  ST + late/readmits potential                         - 0.31079 
+2026-12-01 22:41:35>  Potential STS(Analysis) from Admitted Episodes       - 0.00000 
+2026-12-01 22:41:35>  Service Time Saved (Analysis @ -1.0MB/s, -1.0GB)     - -1.00000 
+2026-12-01 22:41:35>  Service Time Saved (Analysis @ -1.0MB/s)             - -1.00000 
+2026-12-01 22:41:35>  Potential ST Saved (PF) (Analysis) from Admitted Eps - 0.00 
+2026-12-01 22:41:35>  Wasted hits from late/readmits: 0 IOs, 172322 chunks 
+2026-12-01 22:41:35>  IOPS saved ratio                                     - 0.34584 
+2026-12-01 22:41:35>  IOPS saved ratio (Flash)                             - 0.3458 
+2026-12-01 22:41:35>  IOPS saved ratio (AdmitBuffer)                       - 0.0000 
+2026-12-01 22:41:35>  IOPS saved ratio (Partial)                           - 0.06836 
+2026-12-01 22:41:35>  IOPS saved ratio lost from late/readmits             - 0.00000 
+2026-12-01 22:41:35>  IOPS SR (Analysis) from Admitted Episodes            - 0.00000 
+2026-12-01 22:41:35>  IOPS SR (Analysis, ConstantThisEA)                   - -1.00000 
+2026-12-01 22:41:35>  GETs                                                 - 127305 / 127305 
+2026-12-01 22:41:35>      Saved                                            - 44027 
+2026-12-01 22:41:35>      Misses                                           - 83278 
+2026-12-01 22:41:35>      iops_requests/op/GET_TEMP                        - 31263 
+2026-12-01 22:41:35>      iops_requests/op/GET_PERM                        - 95897 
+2026-12-01 22:41:35>      iops_requests/op/GET_NOT_INIT                    - 145 
+2026-12-01 22:41:35>  GET (No Cache) ST                                    - 19.2% 
+2026-12-01 22:41:35>      service_time_nocache/op/GET_TEMP                 - 2.8% 
+2026-12-01 22:41:35>      service_time_nocache/op/GET_PERM                 - 16.4% 
+2026-12-01 22:41:35>      service_time_nocache/op/GET_NOT_INIT             - 0.0% 
+2026-12-01 22:41:35>  PUTs                                                 - 20489 
+2026-12-01 22:41:35>      puts_ios/op/PUT_TEMP                             - 8585 
+2026-12-01 22:41:35>      puts_ios/op/PUT_PERM                             - 11904 
+2026-12-01 22:41:35>  PUT ST                                               - 4.9% 
+2026-12-01 22:41:35>      service_time_writes/op/PUT_TEMP                  - 2.6% 
+2026-12-01 22:41:35>      service_time_writes/op/PUT_PERM                  - 2.3% 
+2026-12-01 22:41:35>  Episodes admitted                                    - 8690 (Analysis: -1) 
+2026-12-01 22:41:35>  Chunk hit ratio                                      - 0.23684 
+2026-12-01 22:41:35>  Chunk hit ratio (Flash)                              - 0.23684 
+2026-12-01 22:41:35>  Flash Cache Hit Rate                                 - 0.23684 
+2026-12-01 22:41:35>  Client Bandwidth [GET]                               - 640.37 MB/s 
+2026-12-01 22:41:35>  Backend Bandwidth [GET+PUT]                          - 683.67 MB/s 
+2026-12-01 22:41:35>  Backend Bandwidth [GET]                              - 489.11 MB/s 
+2026-12-01 22:41:35>  Backend Bandwidth [PUT]                              - 194.56 MB/s 
+2026-12-01 22:41:35>  Chunks Queried                                       - 3097546 
+2026-12-01 22:41:35>  Chunks Saved                                         - 708236 
+2026-12-01 22:41:35>  Chunks Fetched from Backend                          - 2365890 
+2026-12-01 22:41:35>  Flash writes                                         - 172322 
+2026-12-01 22:41:35>  Acceptance Ratio                                     - 0.07290 
+2026-12-01 22:41:35>  Flash write rate                                     - 35.62 MB/s 
+2026-12-01 22:41:35>  Writing Chunks from Admitted Episodes                - 0.0 MB/s (WR Ratio: 0.00) 
+2026-12-01 22:41:35>  Analysis Closest Write Rate                          - -1.00 
+2026-12-01 22:41:35>  Flash Wasted % of WR                                 - 0.40 
+2026-12-01 22:41:35>  Flash Wasted (by admit)                              -  
+2026-12-01 22:41:35>  Flash Wasted (by evict)                              -  
+2026-12-01 22:41:35>  Cache Size                                           - -1.00 GB (Analysis) vs 366.48 (Sim, 3002 items) 
+2026-12-01 22:41:35>  Flash Avg Eviction Age                               - (1562.5,1.8h)
+2026-12-01 22:41:35>  Assumed Flash EA 
+2026-12-01 22:41:35>      Too Short/Bonus Hits                             - 0 (STSR: 0.00) 
+2026-12-01 22:41:35>      Too Long/Extra Writes                            - 0 (WRR: 0.00) 
+2026-12-01 22:41:35>  Flash Mean Time in System                            - (2513.8,2.9h) 
+2026-12-01 22:41:35>  Analysis Mean Time in System                         - -1 
+2026-12-01 22:41:35>  Time to warmup                                       - 1917, 1 hr 21 mins 10 secs 
+2026-12-01 22:41:35>  Simulator RAM usage                                  - 0.2 GB 
+2026-12-01 22:41:35>  Simulator Time                                       - 1 min 7.7 secs 
+2026-12-01 22:41:35>  
+2026-12-01 22:41:35> Results written to out/rejectx-ap-1_0.508154_lru_366.475GB/full_0_0.1_cache_perf.txt.stats.lzma
+2026-12-01 22:41:38> Results written to out/rejectx-ap-1_0.508154_lru_366.475GB/full_0_0.1_cache_perf.txt.lzma
+2026-12-01 22:41:38> 

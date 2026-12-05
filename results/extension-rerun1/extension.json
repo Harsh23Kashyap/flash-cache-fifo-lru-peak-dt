@@ -1,0 +1,183 @@
+{
+ "run": "extension-rerun1",
+ "complete": true,
+ "runs": {
+  "Region2-lru": {
+   "returncode": 0,
+   "seconds": 21.036,
+   "summary": {
+    "file": "out/rejectx-ap-1_0.508154_lru_366.475GB/full_0_0.1_cache_perf.txt.lzma",
+    "PeakServiceTimeSavedRatio1": 0.8281417745698623,
+    "ServiceTimeSavedRatio1": 0.2664514969954358,
+    "FlashWriteRate": 13.876372326521958,
+    "IOPSSavedRatio": 0.322091615376854,
+    "PeakServiceTimeUsed1": 3.662265734260018
+   }
+  },
+  "Region2-fifo": {
+   "returncode": 0,
+   "seconds": 20.881,
+   "summary": {
+    "file": "out/rejectx-ap-1_0.508154_fifo_366.475GB/full_0_0.1_cache_perf.txt.lzma",
+    "PeakServiceTimeSavedRatio1": 0.8281417745698623,
+    "ServiceTimeSavedRatio1": 0.2583795676889534,
+    "FlashWriteRate": 14.29111275932282,
+    "IOPSSavedRatio": 0.31681969528806375,
+    "PeakServiceTimeUsed1": 3.662265734260018
+   }
+  },
+  "Region3-lru": {
+   "returncode": 0,
+   "seconds": 23.802,
+   "summary": {
+    "file": "out/rejectx-ap-1_0.508154_lru_366.475GB/full_0_0.1_cache_perf.txt.lzma",
+    "PeakServiceTimeSavedRatio1": 0.643760649828969,
+    "ServiceTimeSavedRatio1": 0.5299233742981913,
+    "FlashWriteRate": 10.366648192522376,
+    "IOPSSavedRatio": 0.6090057300248383,
+    "PeakServiceTimeUsed1": 2.1586223776229048
+   }
+  },
+  "Region3-fifo": {
+   "returncode": 0,
+   "seconds": 23.238,
+   "summary": {
+    "file": "out/rejectx-ap-1_0.508154_fifo_366.475GB/full_0_0.1_cache_perf.txt.lzma",
+    "PeakServiceTimeSavedRatio1": 0.6373908040866746,
+    "ServiceTimeSavedRatio1": 0.5218403634526487,
+    "FlashWriteRate": 10.579846174795673,
+    "IOPSSavedRatio": 0.6022182327914812,
+    "PeakServiceTimeUsed1": 2.19722027972081
+   }
+  },
+  "Region4-lru": {
+   "returncode": 0,
+   "seconds": 251.083,
+   "summary": {
+    "file": "out/rejectx-ap-1_0.508154_lru_366.475GB/full_0_0.1_cache_perf.txt.lzma",
+    "PeakServiceTimeSavedRatio1": 0.8294955978927421,
+    "ServiceTimeSavedRatio1": 0.8449609058681113,
+    "FlashWriteRate": 39.87582604900163,
+    "IOPSSavedRatio": 0.8060025609728702,
+    "PeakServiceTimeUsed1": 12.00672027977248
+   }
+  },
+  "Region4-fifo": {
+   "returncode": 0,
+   "seconds": 250.515,
+   "summary": {
+    "file": "out/rejectx-ap-1_0.508154_fifo_366.475GB/full_0_0.1_cache_perf.txt.lzma",
+    "PeakServiceTimeSavedRatio1": 0.8302900453011883,
+    "ServiceTimeSavedRatio1": 0.8400767770366047,
+    "FlashWriteRate": 42.515173509557115,
+    "IOPSSavedRatio": 0.8003657997798462,
+    "PeakServiceTimeUsed1": 11.95077622382837
+   }
+  },
+  "Region5-lru": {
+   "returncode": 0,
+   "seconds": 108.419,
+   "summary": {
+    "file": "out/rejectx-ap-1_0.508154_lru_366.475GB/full_0_0.1_cache_perf.txt.lzma",
+    "PeakServiceTimeSavedRatio1": 0.693352109237652,
+    "ServiceTimeSavedRatio1": 0.26962787127158894,
+    "FlashWriteRate": 60.252395882829276,
+    "IOPSSavedRatio": 0.31174515158399363,
+    "PeakServiceTimeUsed1": 7.064251748249717
+   }
+  },
+  "Region5-fifo": {
+   "returncode": 0,
+   "seconds": 107.028,
+   "summary": {
+    "file": "out/rejectx-ap-1_0.508154_fifo_366.475GB/full_0_0.1_cache_perf.txt.lzma",
+    "PeakServiceTimeSavedRatio1": 0.6689931648449923,
+    "ServiceTimeSavedRatio1": 0.2406504077538022,
+    "FlashWriteRate": 63.838063751898964,
+    "IOPSSavedRatio": 0.2737877221369657,
+    "PeakServiceTimeUsed1": 7.625409090906032
+   }
+  },
+  "Region6-lru": {
+   "returncode": 0,
+   "seconds": 119.886,
+   "summary": {
+    "file": "out/rejectx-ap-1_0.508154_lru_366.475GB/full_0_0.1_cache_perf.txt.lzma",
+    "PeakServiceTimeSavedRatio1": 0.33131584183763274,
+    "ServiceTimeSavedRatio1": 0.3180741769615849,
+    "FlashWriteRate": 61.70585587695931,
+    "IOPSSavedRatio": 0.3278318955835988,
+    "PeakServiceTimeUsed1": 8.542199300701668
+   }
+  },
+  "Region6-fifo": {
+   "returncode": 0,
+   "seconds": 119.097,
+   "summary": {
+    "file": "out/rejectx-ap-1_0.508154_fifo_366.475GB/full_0_0.1_cache_perf.txt.lzma",
+    "PeakServiceTimeSavedRatio1": 0.2773064093604005,
+    "ServiceTimeSavedRatio1": 0.2819706086309003,
+    "FlashWriteRate": 68.4708260270122,
+    "IOPSSavedRatio": 0.2877814842235735,
+    "PeakServiceTimeUsed1": 9.232150349648578
+   }
+  },
+  "Region7-lru": {
+   "returncode": 0,
+   "seconds": 107.425,
+   "summary": {
+    "file": "out/rejectx-ap-1_0.508154_lru_366.475GB/full_0_0.1_cache_perf.txt.lzma",
+    "PeakServiceTimeSavedRatio1": 0.34238306666502527,
+    "ServiceTimeSavedRatio1": 0.21889141692759762,
+    "FlashWriteRate": 50.60173681700675,
+    "IOPSSavedRatio": 0.21984195030412837,
+    "PeakServiceTimeUsed1": 9.007912587396731
+   }
+  },
+  "Region7-fifo": {
+   "returncode": 0,
+   "seconds": 105.234,
+   "summary": {
+    "file": "out/rejectx-ap-1_0.508154_fifo_366.475GB/full_0_0.1_cache_perf.txt.lzma",
+    "PeakServiceTimeSavedRatio1": 0.3255938496649444,
+    "ServiceTimeSavedRatio1": 0.19465274763881169,
+    "FlashWriteRate": 54.35187276727823,
+    "IOPSSavedRatio": 0.19774006729649282,
+    "PeakServiceTimeUsed1": 9.237888111872053
+   }
+  }
+ },
+ "analysis": {
+  "per_trace": {
+   "Region2": {
+    "diff_points": 0.0,
+    "write_rate_rel_gap": 0.029888246224711562
+   },
+   "Region3": {
+    "diff_points": 0.6369845742294373,
+    "write_rate_rel_gap": 0.02056575841235546
+   },
+   "Region4": {
+    "diff_points": -0.07944474084462527,
+    "write_rate_rel_gap": 0.06618916075398934
+   },
+   "Region5": {
+    "diff_points": 2.435894439265976,
+    "write_rate_rel_gap": 0.05951079316484959
+   },
+   "Region6": {
+    "diff_points": 5.400943247723234,
+    "write_rate_rel_gap": 0.10963254708827223
+   },
+   "Region7": {
+    "diff_points": 1.6789217000080754,
+    "write_rate_rel_gap": 0.07411081488829635
+   }
+  },
+  "verdict": "inconclusive",
+  "n_traces": 6,
+  "mechanism_fifo_writes_more": 6,
+  "mechanism_check_passed": true,
+  "sign_test_two_sided_p_if_unanimous": 0.03125
+ }
+}

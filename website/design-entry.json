@@ -1,0 +1,9 @@
+{
+ "slug": "study-085",
+ "institution": "Carnegie Mellon University",
+ "area": "storage systems: flash cache admission and eviction",
+ "accent": "#ffd147",
+ "type_pairing": "Helvetica Neue headings and text / Monaco tray labels, trace names and figures (system stacks)",
+ "archetype": "drive-bay split: question, paper result and our finding beside one saved trace's tray label, then the paper half beside our half under setting-named headings, then a trace bay with tray list, evidence sheet, compare picker, step-through and export, one six-row peak-load dumbbell chart, then closed disclosures",
+ "signature": "tray LED: every evaluation trace set as a drive-tray label with one status LED, lit amber where FIFO raised peak load past the 1.0-point target and hollow where d sat below the precision floor"
+}

@@ -1,0 +1,33 @@
+{
+ "per_trace": {
+  "Region2": {
+   "diff_points": 0.0,
+   "write_rate_rel_gap": 0.029888246224711562
+  },
+  "Region3": {
+   "diff_points": 0.6369845742294373,
+   "write_rate_rel_gap": 0.02056575841235546
+  },
+  "Region4": {
+   "diff_points": -0.07944474084462527,
+   "write_rate_rel_gap": 0.06618916075398934
+  },
+  "Region5": {
+   "diff_points": 2.435894439265976,
+   "write_rate_rel_gap": 0.05951079316484959
+  },
+  "Region6": {
+   "diff_points": 5.400943247723234,
+   "write_rate_rel_gap": 0.10963254708827223
+  },
+  "Region7": {
+   "diff_points": 1.6789217000080754,
+   "write_rate_rel_gap": 0.07411081488829635
+  }
+ },
+ "verdict": "inconclusive",
+ "n_traces": 6,
+ "mechanism_fifo_writes_more": 6,
+ "mechanism_check_passed": true,
+ "sign_test_two_sided_p_if_unanimous": 0.03125
+}

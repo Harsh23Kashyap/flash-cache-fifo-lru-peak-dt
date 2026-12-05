@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-085-bay"],
+  "steps": [
+    {"name": "select the Region4 tray", "actions": [{"click": "[data-trace=Region4]"}], "expect": [{"text": ["#case-title", "Region4"]}, {"text": ["#case-status", "confound"]}, {"count": ["[aria-pressed=true]", 1]}]},
+    {"name": "compare with Region6", "actions": [{"select": ["#compare", "Region6"]}], "expect": [{"text": ["#compare-title", "Region6"]}, {"text": ["#case-title", "Region4"]}]},
+    {"name": "keyboard select Region3", "actions": [{"focus": "[data-trace=Region3]"}, {"press": "Enter"}], "expect": [{"text": ["#case-title", "Region3"]}, {"text": ["#case-status", "precision floor"]}]},
+    {"name": "open the method disclosure", "actions": [{"click": "#methods summary"}], "expect": [{"visible": "#methods p"}]},
+    {"name": "open the evidence disclosure", "actions": [{"click": "#evidence summary"}], "expect": [{"visible": "#claim-list"}, {"count": ["#claim-list li", 17]}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}, {"visible": "#motion-note"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "Paused"]}]},
+  "export": {"before": [{"click": "[data-trace=Region5]"}, {"select": ["#compare", "Region2"]}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

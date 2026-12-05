@@ -1,0 +1,7 @@
+{
+ "run": "rejectx-region1",
+ "returncode": 1,
+ "seconds": 21.384,
+ "timed_out": false,
+ "summary": null
+}

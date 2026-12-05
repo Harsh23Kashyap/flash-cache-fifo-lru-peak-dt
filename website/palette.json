@@ -1,0 +1,24 @@
+{
+ "pairs": [
+  {"name": "dark: primary text on page", "fg": "#e9e7e2", "bg": "#17191c", "kind": "text"},
+  {"name": "dark: primary text on tray", "fg": "#e9e7e2", "bg": "#1f2226", "kind": "text"},
+  {"name": "dark: primary text on label plate", "fg": "#e9e7e2", "bg": "#272b30", "kind": "text"},
+  {"name": "dark: secondary text on page", "fg": "#b9bbbf", "bg": "#17191c", "kind": "text"},
+  {"name": "dark: secondary text on tray", "fg": "#b9bbbf", "bg": "#1f2226", "kind": "text"},
+  {"name": "dark: secondary text on label plate", "fg": "#b9bbbf", "bg": "#272b30", "kind": "text"},
+  {"name": "dark: muted text on page", "fg": "#9a9ea5", "bg": "#17191c", "kind": "text"},
+  {"name": "dark: muted text on tray", "fg": "#9a9ea5", "bg": "#1f2226", "kind": "text"},
+  {"name": "dark: muted text on label plate", "fg": "#9a9ea5", "bg": "#272b30", "kind": "text"},
+  {"name": "dark: amber figure on page", "fg": "#ffd147", "bg": "#17191c", "kind": "text"},
+  {"name": "dark: amber figure on tray", "fg": "#ffd147", "bg": "#1f2226", "kind": "text"},
+  {"name": "dark: amber figure on label plate", "fg": "#ffd147", "bg": "#272b30", "kind": "text"},
+  {"name": "dark: ink on amber button", "fg": "#17191c", "bg": "#ffd147", "kind": "text"},
+  {"name": "dark: FIFO dot on tray", "fg": "#ffd147", "bg": "#1f2226", "kind": "ui"},
+  {"name": "dark: LRU ring on tray", "fg": "#9aa0a6", "bg": "#1f2226", "kind": "ui"},
+  {"name": "dark: LRU ring on label plate", "fg": "#9aa0a6", "bg": "#272b30", "kind": "ui"},
+  {"name": "dark: axis line on tray", "fg": "#6b7078", "bg": "#1f2226", "kind": "ui"},
+  {"name": "dark: hollow LED ring on tray", "fg": "#9a9ea5", "bg": "#1f2226", "kind": "ui"},
+  {"name": "dark: focus ring on page", "fg": "#ffd147", "bg": "#17191c", "kind": "ui"},
+  {"name": "dark: control border on tray", "fg": "#80858c", "bg": "#1f2226", "kind": "ui"}
+ ]
+}

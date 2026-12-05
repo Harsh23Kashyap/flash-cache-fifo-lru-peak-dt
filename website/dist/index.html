@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="dark">
+  <title>FIFO or LRU behind a flash cache: a study of Baleen</title>
+  <meta name="description" content="An independent study of Baleen (USENIX FAST 2024): the paper's result at LRU eviction, and our test of FIFO against LRU under RejectX admission on the evaluation traces.">
+  <script type="module" crossorigin src="/flash-cache-fifo-lru-peak-dt/assets/main-DnjrmV42.js"></script>
+  <link rel="stylesheet" crossorigin href="/flash-cache-fifo-lru-peak-dt/assets/main-BzpHE28m.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <p class="wordmark">Flash cache eviction study</p>
+    <p class="bar-meta">A study of Baleen, USENIX FAST 2024</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The page needs data.json from the same folder; check the connection and try again.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <section class="hero" aria-labelledby="question">
+        <div class="hero-text">
+          <h1 id="question">Does FIFO eviction change peak disk load behind a flash cache?</h1>
+          <h2 class="kicker">The paper, at LRU eviction</h2>
+          <p>Baleen (Wong et al., USENIX FAST 2024) picks what a flash cache admits and prefetches, to cut peak Disk-head Time on the disks behind it. At LRU eviction (page 6) it reports a 12% average drop against RejectX across 7 traces. <span class="label">Reported by the paper, unrun here</span></p>
+          <h2 class="kicker">Our test: FIFO against LRU under RejectX, evaluation traces</h2>
+          <p class="finding"><span class="figure" id="finding-figure"></span> <span id="finding-text"></span> <span class="label">Clean rerun</span></p>
+          <p>Control: the LRU arm, the paper's own eviction policy, on the same admission policy, cache size and trace.</p>
+          <p><a class="action" href="#bay">Open the trace bay</a></p>
+        </div>
+        <aside class="hero-tray" aria-labelledby="saved-title">
+          <h2 class="kicker" id="saved-title">Saved trace from our FIFO against LRU test, largest d</h2>
+          <div id="saved-tray"></div>
+        </aside>
+      </section>
+
+      <section class="halves" aria-label="The paper and our study">
+        <article class="half" aria-labelledby="paper-half">
+          <h2 id="paper-half">The paper</h2>
+          <h3>What Baleen set out to do, at LRU eviction</h3>
+          <p>A flash cache saves disk work but has a write budget, so it must choose what to admit. Baleen trains a model on a trace's first day to choose admissions and prefetches, scored by peak Disk-head Time, the seek and transfer time disks spend on misses (Eq 1 of the paper). Its reported result, above, was not rerun here.</p>
+          <h3>Our replay: RejectX on Region1 against the authors' released row, public DT constants</h3>
+          <p>The flash write rate (35.624801 MB/s) and the IOPS saved ratio matched the released row exactly. Peak DT saved ratio was 0.776 against 0.798 and mean DT saved ratio 0.275 against 0.283, outside the tolerance set before the run. <span class="label">Released-output replay</span></p>
+          <details class="more">
+            <summary><h4>DT constants: public against Meta's</h4></summary>
+            <p>The no-cache DT total was 13.7% higher with identical IO counts, which points at the DT weights: the public simulator uses testbed constants (11.5 ms per IO, 143 MB/s), and the paper states on page 18 that Meta's constants are not public. <span class="label">Released-output replay</span></p>
+          </details>
+        </article>
+        <article class="half" aria-labelledby="our-half">
+          <h2 id="our-half">Our study</h2>
+          <h3>Our test: FIFO against LRU under RejectX, Region1 example parameters, evaluation traces</h3>
+          <p>The registered rule asked for d, FIFO minus LRU peak load in points of the no-cache peak, of at least +1.0 on all 6 traces. 3 of 6 reached it. The signs were 4 positive, 1 zero and 1 negative, so the two-sided sign test does not reach its unanimous floor of p = 0.031 at n = 6. <span class="label">Clean rerun</span></p>
+          <details class="more">
+            <summary><h4>Precision floor and the Region4 confound</h4></summary>
+            <p>On 3 of 6 traces (Region2, Region3, Region4) d is below the 1.0-point precision floor, so this setup cannot tell FIFO from LRU there. On the other 3, FIFO raised peak load by 1.679 to 5.401 points. <span class="label">Clean rerun</span></p>
+            <p>Region4 trips the confound clause: FIFO had the lower peak by 0.079 points while writing 6.6% more to flash than LRU, above the 5% bound. <span class="label">Clean rerun</span></p>
+          </details>
+          <details class="more">
+            <summary><h4>Secondary measures, same runs</h4></summary>
+            <p>FIFO wrote more to flash than LRU on 6 of 6 traces, by 2.1% to 11.0%. Mean DT saved was lower under FIFO on 6 of 6 traces, by 0.49 to 3.61 points. The ratio of the peak difference to the mean DT drop was 0.00, 0.79, -0.16, 0.84, 1.50 and 0.69 for Region2 to Region7, so the peak moved more than the mean on 1 of 6 traces (Region6). <span class="label">Clean rerun</span></p>
+          </details>
+          <details class="more">
+            <summary><h4>Validator, clean rerun and cost</h4></summary>
+            <p>A separately written validator passed 107 of 107 checks and rejected 8 of 8 planted corruptions, recomputing peak load from the simulator's per-window counters. <span class="label">Separately implemented local validation</span></p>
+            <p>The clean rerun matched: 60 of 60 raw result values bit-identical, largest peak-load difference 0.0 points against a 0.001 tolerance, same verdict. <span class="label">Clean rerun</span></p>
+            <p>The 12 simulations took 2,033 s summed against a 26 CPU-minute estimate, and 6 min 35 s of wall time with 6 workers. <span class="label">Actual local execution</span></p>
+          </details>
+          <details class="more">
+            <summary><h4>Development slice: Region1, not scored</h4></summary>
+            <p>d was +0.17 points and FIFO wrote 4.7% more. <span class="label">Actual local execution</span></p>
+          </details>
+        </article>
+      </section>
+
+      <section id="bay" class="bay" aria-labelledby="bay-title" tabindex="-1">
+        <h2 id="bay-title">Trace bay: RejectX, LRU control against FIFO, evaluation traces</h2>
+        <p class="lede">Pick a trace, compare it with a second one and export a trace card. Peak load is a percent of the no-cache peak; lower is better.</p>
+        <div class="bay-grid">
+          <nav class="tray-nav" aria-label="Evaluation traces">
+            <ul id="tray-list" class="tray-list"></ul>
+            <p class="legend"><span class="led on" aria-hidden="true"></span> d reached the 1.0-point target</p>
+            <p class="legend"><span class="led" aria-hidden="true"></span> d below the 1.0-point precision floor</p>
+          </nav>
+          <div class="sheet-wrap">
+            <div class="sheet-controls">
+              <label for="compare">Compare with</label>
+              <select id="compare"></select>
+              <button id="export" type="button" class="secondary">Export trace card</button>
+            </div>
+            <div id="sheet" class="sheet" aria-live="polite"></div>
+            <p id="export-note" class="note" role="status"></p>
+          </div>
+        </div>
+        <figure class="chart" aria-labelledby="chart-title">
+          <figcaption>
+            <span id="chart-title" class="chart-title">Peak load by trace, percent of the no-cache peak, with d beside each trace</span>
+            <span class="chart-key"><span class="key-ring" aria-hidden="true"></span> LRU control <span class="key-dot" aria-hidden="true"></span> FIFO</span>
+          </figcaption>
+          <div class="chart-controls">
+            <button id="play" type="button" class="secondary">Play</button>
+            <span id="playstate" aria-live="polite">Steps through the traces once</span>
+            <p id="motion-note" class="note" hidden>Reduced motion is on, so the chart shows every trace at once without playback.</p>
+          </div>
+          <div class="chart-axis" aria-hidden="true" id="chart-axis"></div>
+          <ol id="chart-rows" class="chart-rows"></ol>
+        </figure>
+      </section>
+
+      <section class="disclosures" aria-label="Details">
+        <details id="application">
+          <summary>What the application does</summary>
+          <p>The trace bay reads data.json, which build/project_data.py writes only from the validator's recomputed values, after checking that both validations passed, that their input hashes still match and that the clean rerun matched. Each value must already appear in the claim that states it. The export is a JSON trace card with the package version, the data sha256 and the claim ids; website/tools/check_export.py accepts it only if every value equals the published one.</p>
+        </details>
+        <details id="methods">
+          <summary>How the extension was run</summary>
+          <p>Both arms run the public BCacheSim simulator (commit ddeb2d8) with RejectX admission at the authors' Region1 example parameters, no RAM cache and no prefetching, on one public sample per trace. They differ only in eviction order. The rule, the traces and the target were sealed in PROTOCOL.md before any evaluation run. Region1 served as the development slice and is not scored.</p>
+        </details>
+        <details id="reproduction">
+          <summary>What was replicated</summary>
+          <p>Replicated: one RejectX row on Region1 against the authors' released results, with the write rate and the IOPS saved ratio exact and the two DT ratios off because of the DT constants. Not replicated: any Baleen policy run, the paper's average peak result and its absolute DT values.</p>
+        </details>
+        <details id="limits">
+          <summary>Limits</summary>
+          <p>One public sample per trace; a different sample could move the traces near the floor. One operating point: one cache size, no RAM cache, no prefetching. The arms are not matched on write rate, so each d mixes eviction order with write budget. Both arms use the public DT constants. The simulator is deterministic, so the clean rerun shows the pipeline repeats and says nothing about variation across samples. Novelty was not searched.</p>
+        </details>
+        <details id="unrun">
+          <summary>Not run</summary>
+          <p>Baleen and CoinFlip under FIFO eviction, a write-matched FIFO arm, other samples and cache sizes, and the paper's absolute DT numbers were not run. <span class="label">Unrun</span></p>
+        </details>
+        <details id="evidence">
+          <summary>Evidence</summary>
+          <p>Files in this package: FINDINGS.md, CLAIMS.md, claims.json, PROTOCOL.md, BASELINE_FIDELITY.md, results/extension-run1/extension.json, results/extension-run1-validation.json and results/rerun.json. Every claim on this page, with its label:</p>
+          <ul id="claim-list" class="claim-list"></ul>
+        </details>
+        <details id="sources">
+          <summary>Sources and licenses</summary>
+          <ul class="source-list">
+            <li>Baleen: ML Admission &amp; Prefetching for Flash Caches, Wong et al., USENIX FAST 2024, <a href="https://www.usenix.org/system/files/fast24-wong.pdf">open access PDF</a>; copyright with the authors, not redistributed here.</li>
+            <li>BCacheSim, the authors' simulator, <a href="https://github.com/wonglkd/BCacheSim">github.com/wonglkd/BCacheSim</a> at commit ddeb2d8; Apache 2.0.</li>
+            <li>Meta Tectonic bulk storage traces, <a href="https://ftp.pdl.cmu.edu/pub/datasets/Baleen24/">Baleen24 dataset page</a>; Apache 2.0 as stated there.</li>
+            <li>Design guidance: Unslop by Damir Sokolovsky, CC BY 4.0. No code from it is included in this site.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer class="foot">
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of Baleen: ML Admission &amp; Prefetching for Flash Caches (Wong et al., USENIX FAST 2024); not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/flash-cache-fifo-lru-peak-dt">Source and supplied research evidence</a></p></body>
+</html>

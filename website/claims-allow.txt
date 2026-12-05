@@ -1,0 +1,12 @@
+# Structural numbers that are not study results
+# publication year in the paper citation
+2024
+# chart axis ticks, percent of the no-cache peak (rendered by src/main.ts)
+0
+20
+40
+60
+80
+# license versions in the sources list (Apache 2.0, CC BY 4.0)
+2.0
+4.0

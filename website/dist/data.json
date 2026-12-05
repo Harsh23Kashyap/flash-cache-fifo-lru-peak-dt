@@ -1,0 +1,302 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Under the registered rule the result is inconclusive: FIFO minus LRU peak load reached the +1.0-point target on 3 of 6 evaluation traces.",
+   "label": "clean rerun",
+   "display_values": [
+    "1.0",
+    "3",
+    "6"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "d was 0.000 points on Region2, +0.637 on Region3, -0.079 on Region4, +2.436 on Region5, +5.401 on Region6 and +1.679 on Region7, in percentage points of the no-cache peak.",
+   "label": "clean rerun",
+   "display_values": [
+    "0.000",
+    "0.637",
+    "0.079",
+    "2.436",
+    "5.401",
+    "1.679"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "LRU (control) against FIFO peak load, percent of the no-cache peak: Region2 17.186% and 17.186%, Region3 35.624% and 36.261%, Region4 17.050% and 16.971%, Region5 30.665% and 33.101%, Region6 66.868% and 72.269%, Region7 65.762% and 67.441%.",
+   "label": "clean rerun",
+   "display_values": [
+    "17.186%",
+    "35.624%",
+    "36.261%",
+    "17.050%",
+    "16.971%",
+    "30.665%",
+    "33.101%",
+    "66.868%",
+    "72.269%",
+    "65.762%",
+    "67.441%"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The signs were 4 positive, 1 zero and 1 negative, so the two-sided sign test does not reach its unanimous floor of p = 0.031 at n = 6.",
+   "label": "clean rerun",
+   "display_values": [
+    "4",
+    "1",
+    "1",
+    "0.031",
+    "6"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "On 3 of 6 traces (Region2, Region3, Region4) d is below the 1.0-point precision floor, so this setup cannot tell FIFO from LRU there; on the other 3, FIFO raised peak load by 1.679 to 5.401 points.",
+   "label": "clean rerun",
+   "display_values": [
+    "3",
+    "6",
+    "1.0",
+    "3",
+    "1.679",
+    "5.401"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Region4 trips the confound clause: FIFO had the lower peak by 0.079 points while writing 6.6% more to flash than LRU, above the 5% bound.",
+   "label": "clean rerun",
+   "display_values": [
+    "0.079",
+    "6.6%",
+    "5%"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "FIFO wrote more to flash than LRU on 6 of 6 traces, by 2.1% to 11.0%; the per-trace gaps were +3.0%, +2.1%, +6.6%, +6.0%, +11.0% and +7.4% for Region2 to Region7.",
+   "label": "clean rerun",
+   "display_values": [
+    "6",
+    "6",
+    "2.1%",
+    "11.0%",
+    "3.0%",
+    "6.6%",
+    "6.0%",
+    "7.4%"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Mean DT saved was lower under FIFO on 6 of 6 traces, by 0.49 to 3.61 points.",
+   "label": "clean rerun",
+   "display_values": [
+    "6",
+    "6",
+    "0.49",
+    "3.61"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "The ratio of the peak difference to the mean DT drop was 0.00, 0.79, -0.16, 0.84, 1.50 and 0.69 for Region2 to Region7, so the peak moved more than the mean on 1 of 6 traces (Region6).",
+   "label": "clean rerun",
+   "display_values": [
+    "0.00",
+    "0.79",
+    "0.16",
+    "0.84",
+    "1.50",
+    "0.69",
+    "1",
+    "6"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "A separately written validator passed 107 of 107 checks and rejected 8 of 8 planted corruptions, recomputing peak load from the simulator's per-window counters.",
+   "label": "separately implemented local validation",
+   "display_values": [
+    "107",
+    "107",
+    "8",
+    "8"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "The clean rerun matched: 60 of 60 raw result values bit-identical, largest peak-load difference 0.0 points against a 0.001 tolerance, same verdict.",
+   "label": "clean rerun",
+   "display_values": [
+    "60",
+    "60",
+    "0.0",
+    "0.001"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "The 12 simulations took 2,033 s summed against a 26 CPU-minute estimate, and 6 min 35 s of wall time with 6 workers.",
+   "label": "actual local execution",
+   "display_values": [
+    "12",
+    "2,033",
+    "26",
+    "6",
+    "35",
+    "6"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "Development slice (Region1, run before the seal and not scored): d was +0.17 points and FIFO wrote 4.7% more.",
+   "label": "actual local execution",
+   "display_values": [
+    "1",
+    "0.17",
+    "4.7%"
+   ]
+  },
+  {
+   "id": "C14",
+   "text": "Against the authors' released Region1 RejectX row, the flash write rate (35.624801 MB/s) and IOPS saved ratio matched exactly; peak DT saved ratio was 0.776 against 0.798 and mean DT saved ratio 0.275 against 0.283, outside tolerance.",
+   "label": "released-output replay",
+   "display_values": [
+    "1",
+    "35.624801",
+    "0.776",
+    "0.798",
+    "0.275",
+    "0.283"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "The no-cache DT total was 13.7% higher with identical IO counts, which points at the DT weights: the public simulator uses testbed constants (11.5 ms per IO, 143 MB/s), and the paper states on page 18 that Meta's constants are not public.",
+   "label": "released-output replay",
+   "display_values": [
+    "13.7%",
+    "11.5",
+    "143",
+    "18"
+   ]
+  },
+  {
+   "id": "C16",
+   "text": "The paper holds eviction at LRU for every policy it compares (page 6) and reports that Baleen lowers peak DT by 12% on average over RejectX across 7 traces; neither was run here.",
+   "label": "unrun",
+   "display_values": [
+    "6",
+    "12%",
+    "7"
+   ]
+  },
+  {
+   "id": "C17",
+   "text": "Baleen and CoinFlip under FIFO eviction, a write-matched FIFO arm, other samples and cache sizes, and the paper's absolute DT numbers were not run.",
+   "label": "unrun",
+   "display_values": []
+  }
+ ],
+ "traces": [
+  {
+   "trace": "Region2",
+   "lru": "17.186%",
+   "fifo": "17.186%",
+   "d": "0.000",
+   "write_gap": "+3.0%",
+   "status": "below floor",
+   "claim_ids": [
+    "C2",
+    "C3",
+    "C7",
+    "C5"
+   ]
+  },
+  {
+   "trace": "Region3",
+   "lru": "35.624%",
+   "fifo": "36.261%",
+   "d": "+0.637",
+   "write_gap": "+2.1%",
+   "status": "below floor",
+   "claim_ids": [
+    "C2",
+    "C3",
+    "C7",
+    "C5"
+   ]
+  },
+  {
+   "trace": "Region4",
+   "lru": "17.050%",
+   "fifo": "16.971%",
+   "d": "-0.079",
+   "write_gap": "+6.6%",
+   "status": "confound",
+   "claim_ids": [
+    "C2",
+    "C3",
+    "C7",
+    "C6"
+   ]
+  },
+  {
+   "trace": "Region5",
+   "lru": "30.665%",
+   "fifo": "33.101%",
+   "d": "+2.436",
+   "write_gap": "+6.0%",
+   "status": "at target",
+   "claim_ids": [
+    "C2",
+    "C3",
+    "C7",
+    "C5"
+   ]
+  },
+  {
+   "trace": "Region6",
+   "lru": "66.868%",
+   "fifo": "72.269%",
+   "d": "+5.401",
+   "write_gap": "+11.0%",
+   "status": "at target",
+   "claim_ids": [
+    "C2",
+    "C3",
+    "C7",
+    "C5"
+   ]
+  },
+  {
+   "trace": "Region7",
+   "lru": "65.762%",
+   "fifo": "67.441%",
+   "d": "+1.679",
+   "write_gap": "+7.4%",
+   "status": "at target",
+   "claim_ids": [
+    "C2",
+    "C3",
+    "C7",
+    "C5"
+   ]
+  }
+ ],
+ "summary": {
+  "verdict": "inconclusive",
+  "traces_at_target": 3,
+  "n_traces": 6,
+  "target_points": "1.0",
+  "saved_trace": "Region6"
+ },
+ "data_sha256": "5a760e6af9f1c4e6e98834fc4414b167e395cfd0055998a75a0b476b9a184ffb"
+}

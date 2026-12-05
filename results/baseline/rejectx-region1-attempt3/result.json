@@ -1,0 +1,14 @@
+{
+ "run": "rejectx-region1-attempt3",
+ "returncode": 0,
+ "seconds": 77.839,
+ "timed_out": false,
+ "summary": {
+  "file": "out/rejectx-ap-1_0.508154_lru_366.475GB/full_0_0.1_cache_perf.txt.lzma",
+  "PeakServiceTimeSavedRatio1": 0.7762384579038265,
+  "ServiceTimeSavedRatio1": 0.2746800966156382,
+  "FlashWriteRate": 35.624800685317396,
+  "IOPSSavedRatio": 0.34583873374965635,
+  "PeakServiceTimeUsed1": 7.09685314686385
+ }
+}
